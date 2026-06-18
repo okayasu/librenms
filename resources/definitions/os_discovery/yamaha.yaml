@@ -1,0 +1,5 @@
+modules:
+    os:
+        sysDescr_regex: '/^(?<hardware>\S+)\s+Rev\.(?<version>\S+)/'
+        hardware_mib: YAMAHA-PRODUCTS-MIB
+        serial: YAMAHA-RT-HARDWARE::yrhModuleSerialNumber.1
